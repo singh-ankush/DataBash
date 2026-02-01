@@ -1,0 +1,30 @@
+{
+  "name": "databash",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "example": "ts-node --transpile-only example.ts",
+    "example:dev": "cross-env AUTO_TRY_COMMON_CREDS=1 ts-node --transpile-only example.ts",
+    "cli": "ts-node --transpile-only src/cli.ts"
+  },
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mysql2": "^3.16.1",
+    "openai": "^6.16.0",
+    "oracledb": "^5.4.0",
+    "ts-command-line-args": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "cross-env": "^7.0.3",
+    "ts-node": "^10.9.1"
+  }
+}
